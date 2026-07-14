@@ -1,0 +1,14 @@
+{
+  "status": "success",
+  "data": {
+    "total_books": 12,
+    "total_pages": 3450,
+    "total_time_spent": 86400,
+    "streak_days": 7,
+    "longest_streak": 14,
+    "books_by_month": [
+      {"month": "2024-01", "count": 2},
+      {"month": "2024-02", "count": 3}
+    ]
+  }
+}

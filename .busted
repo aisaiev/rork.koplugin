@@ -1,0 +1,9 @@
+return {
+  default = {
+    root = { "./spec" },
+    output = "utfTerminal",
+    pattern = "_spec%.lua$",
+    verbose = true,
+    lpath = "./spec/?.lua;./?.lua;;",
+  }
+}

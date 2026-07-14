@@ -1,0 +1,19 @@
+{
+  "success": true,
+  "ver": "1",
+  "serverTime": 1705480100,
+  "sync": {
+    "success": true,
+    "ver": "50",
+    "cleanupChanges": ["change-uid-1", "change-uid-2"],
+    "applyChanges": [
+      {
+        "action": "update",
+        "table": "marafon",
+        "pointer_uid": "marafon-1",
+        "data": "{\"uid\":\"marafon-1\",\"progress\":\"180\",\"status\":\"3\",\"time_spent\":\"10800\"}"
+      }
+    ],
+    "serverTime": 1705480100
+  }
+}

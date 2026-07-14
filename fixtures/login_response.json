@@ -1,0 +1,17 @@
+{
+  "name": "Test Reader",
+  "avatar": "https://cdn.example.com/avatars/user-uid-456.jpg",
+  "role": "1",
+  "email": "reader@example.com",
+  "token": "test-jwt-token-abc123",
+  "appearance": "0",
+  "tariff_plan": "0",
+  "tariff_plan_expires_date_unix": "0",
+  "focus_mode": "0",
+  "focus_mode_setting": "0",
+  "rating_system": "1",
+  "rating_sign": "0",
+  "language": "1",
+  "created_at": "1783931665000",
+  "username": null
+}

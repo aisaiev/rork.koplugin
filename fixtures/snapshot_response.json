@@ -1,0 +1,68 @@
+{
+  "status": "success",
+  "data": {
+    "books": [
+      {
+        "uid": "book-1",
+        "title": "The Great Gatsby",
+        "author": "F. Scott Fitzgerald",
+        "image": "https://cdn.example.com/covers/gatsby.jpg",
+        "catalog_book_id": "cat-100",
+        "isbn_u": "9780743273565",
+        "creation_type": "0",
+        "date_created": "2024-01-15T10:00:00Z"
+      },
+      {
+        "uid": "book-2",
+        "title": "1984",
+        "author": "George Orwell",
+        "image": "https://cdn.example.com/covers/1984.jpg",
+        "catalog_book_id": "cat-200",
+        "isbn_u": "9780451524935",
+        "creation_type": "0",
+        "date_created": "2024-02-20T14:30:00Z"
+      }
+    ],
+    "marafon": [
+      {
+        "uid": "marafon-1",
+        "book_uid": "book-1",
+        "status": "2",
+        "pages_total": "180",
+        "track": "0",
+        "progress": "45",
+        "time_spent": "7200",
+        "date_start": "2024-01-16",
+        "privacy": "0",
+        "rating": "4"
+      },
+      {
+        "uid": "marafon-2",
+        "book_uid": "book-2",
+        "status": "1",
+        "pages_total": "328",
+        "track": "0",
+        "progress": "120",
+        "time_spent": "14400",
+        "date_start": "2024-02-21",
+        "privacy": "0"
+      }
+    ],
+    "progress": [
+      {
+        "uid": "progress-1",
+        "marafon_uid": "marafon-1",
+        "page_start": "1",
+        "page_end": "45",
+        "time_start": "1705392000000",
+        "time_end": "1705399200000",
+        "completed": "1"
+      }
+    ],
+    "notes": [],
+    "collections": [],
+    "collections__books": [],
+    "pause": []
+  },
+  "serverTime": 1705480000
+}
