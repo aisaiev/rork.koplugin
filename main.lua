@@ -109,9 +109,6 @@ function RorkPlugin:_register_reader_indicator()
 
     self.ui.view:registerViewModule("rork_recording_dot", indicator)
   end)
-  if not ok then
-    print("Rork: failed to register reader indicator - " .. tostring(err))
-  end
 end
 
 function RorkPlugin:_refresh_indicator()
@@ -329,7 +326,7 @@ function RorkPlugin:save_session_state(marafon, book_title, page, snapshot)
   self.settings:saveSetting("rork_session_marafon_data", marafon)
   self.settings:saveSetting("rork_session_track", marafon.track)
   self.settings:saveSetting("rork_session_pages_total_rork", tonumber(marafon.pages_total) or 0)
-  self.settings:saveSetting("rork_last_sync_timestamp", snapshot.serverTime)
+  self.settings:saveSetting("rork_last_sync_timestamp", snapshot.serverTime - 1)
 
   local koreader_total = self:get_total_pages()
   self.settings:saveSetting("rork_session_total_pages", koreader_total)
@@ -421,7 +418,7 @@ function RorkPlugin:end_session()
   local last_sync = self.settings:readSetting("rork_last_sync_timestamp") or 0
   local ok, resp = self.rork_sync:push_tick(token, pending, last_sync, "14.0", "android")
   if ok then
-    self.settings:saveSetting("rork_last_sync_timestamp", resp.serverTime)
+    self.settings:saveSetting("rork_last_sync_timestamp", resp.serverTime - 1)
   end
 
   self.settings:clearSetting("rork_session_start_page")

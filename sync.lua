@@ -103,7 +103,6 @@ function Sync:push_tick(token, local_changes, last_sync_ts, ui_version, platform
     localChanges = prepared,
     lastSyncSuccessTimestamp = last_sync_ts,
   })
-
   local status, response_body = self.http_client:request("POST", url, headers, body)
   if status ~= 200 then
     self.state = Sync.STATES.FAILURE
@@ -241,9 +240,9 @@ function Sync.find_marafon_for_book(book_title, book_isbn, snapshot)
       local isbn_clean = book.isbn_u:gsub("[%- ]", "")
       if book_isbn == isbn_clean then matched = true end
     end
-    if not matched and book.title then
+    if not matched and book.title and book.title ~= "" then
       local a, b = book.title:lower(), book_title:lower()
-      if a == b or a:find(b, 1, true) or b:find(a, 1, true) then matched = true end
+      if a == b or a:find(b, 1, true) or (#a > 0 and #b > 0 and b:find(a, 1, true)) then matched = true end
     end
     if matched then
       for _, m in ipairs(snapshot.data.marafon or {}) do
